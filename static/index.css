@@ -78,8 +78,8 @@ button a:hover {
         background-size:cover;
     }
     
-    #film {
-        background-image: url("../img/sony-1455035_1280.jpg");
+    #alcimfoto {
+        background-image: url("../img/photographer-2179204_1280.jpg");
         background-attachment: fixed;/*CSAK ENNYIT ÍRTAM HOZZÁ!!!*/
         background-repeat: no-repeat;
         background-position: center;
@@ -93,28 +93,16 @@ button a:hover {
         background-position: center;
         background-size:cover;
     }
-    #alcimszin {
-        background-image: url("../img/enactment-258631_1920.jpg");
-        background-attachment: fixed;/*CSAK ENNYIT ÍRTAM HOZZÁ!!!*/
-        background-repeat: no-repeat;
-        background-position: top;
-        background-size:cover;
-    }
-    #alcimzene {
-        background-image: url('../img/singer-2606347_1920.jpg');
-        background-attachment: fixed;/*CSAK ENNYIT ÍRTAM HOZZÁ!!!*/
-        background-repeat: no-repeat;
-        background-position: center;
-        background-size:cover;
-    }
-    #alcimbeszed {
+    
+    #alcimhang {
         background-image: url('../img/microphone-5594702_1920.jpg');
         background-attachment: fixed;/*CSAK ENNYIT ÍRTAM HOZZÁ!!!*/
         background-repeat: no-repeat;
         background-position: center;
         background-size:cover;
     }
-    #alcimfilm {
+    
+    #alcimvideo {
         background-image: url('../img/people-3109248_1280.jpg');
         background-attachment: fixed;/*CSAK ENNYIT ÍRTAM HOZZÁ!!!*/
         background-repeat: no-repeat;
